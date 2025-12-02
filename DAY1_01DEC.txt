@@ -1,0 +1,6 @@
+Creating a scientific calculator using HTML, CSS and Typescript
+
+Note: Ensure that proper security practices are followed!
+
+CSS (cannot run by itself , you need an html file to load CSS into)
+Create user interface (UI)
